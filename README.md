@@ -4,7 +4,9 @@ A Star Fox–style 3D browser shooter set inside a gaming PC. Kai shrinks down a
 
 ## Play
 
-No build step. Serve the folder with any static web server and open `index.html`, for example:
+**Online:** https://medavid16.github.io/rig-runner/ (once GitHub Pages is enabled)
+
+**Locally:** no build step. Serve the folder with any static web server and open `index.html`, for example:
 
 ```
 npx serve .
